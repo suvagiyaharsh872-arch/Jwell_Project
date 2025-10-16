@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin | Dashboard</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+  <link rel="stylesheet" href="../assets/admin.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html"><span class="brand-badge"></span>Jewelry Admin</a>
+      <nav class="nav">
+        <a class="active" href="index.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="orders.html">Orders</a>
+        <a href="customers.html">Customers</a>
+        <a href="settings.html">Settings</a>
+        <a href="../index.html">View Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="admin-page-title">Dashboard</h1>
+
+    <section class="kpis">
+      <div class="card"><div>Products</div><h2>248</h2></div>
+      <div class="card"><div>New Orders</div><h2>12</h2></div>
+      <div class="card"><div>Total Sales</div><h2>₹24,890</h2></div>
+      <div class="card"><div>Customers</div><h2>1,245</h2></div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h2 style="margin:0 0 12px;">Recent Orders</h2>
+      <table class="table">
+        <thead><tr><th>Order ID</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th><th>Date</th></tr></thead>
+        <tbody>
+          <tr><td>#ORD-001</td><td>John Doe</td><td>Diamond Ring</td><td>₹1,299</td><td><span class="status ok">Completed</span></td><td>15-05-2025</td></tr>
+          <tr><td>#ORD-002</td><td>Jane Smith</td><td>Gold Necklace</td><td>₹899</td><td><span class="status muted">Shipped</span></td><td>14-05-2025</td></tr>
+          <tr><td>#ORD-003</td><td>Robert Johnson</td><td>Pearl Earrings</td><td>₹450</td><td><span class="status warn">Pending</span></td><td>13-05-2025</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="userdashboard.master.cs" Inherits="jwell_project.User.userdashboard" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <meta charset="utf-8" />
+                    <meta name="viewport" content="width=device-width,initial-scale=1" />
+                    <title>Jewelry Show | Home</title>
+                    <link rel="stylesheet" href="../assets/styles.css" />
+                </head>
+                <body>
+                    <header class="site-header">
+                        <div class="container bar">
+                            <a class="brand" href="userdashboard.aspx">
+                                <span class="brand-badge" aria-hidden="true"></span>
+                                Jewelry Show
+                            </a>
+                            <nav class="nav">
+                                <a href="userdashboard.aspx">Home</a>
+                                <a href="products.aspx">Products</a>
+                                <a href="categories.aspx">Categories</a>
+                                <a href="contact.aspx">Contact</a>
+                                <a href="cart.aspx">Cart</a>
+                                <a><asp:LinkButton ID="lblogout" runat="server">Logout</asp:LinkButton></a>
+
+                            </nav>
+                        </div>
+                    </header>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                <section class="hero">
+                    <div class="container wrap">
+                        <div>
+                            <h1>Timeless pieces, crafted to perfection.</h1>
+                            <p>Explore our curated collection of rings, necklaces, earrings and bracelets, designed with elegance and care.</p>
+                            <a class="btn" href="products.html">Shop Collection</a>
+                            <a class="btn outline" href="categories.html">Browse Categories</a>
+                        </div>
+                        <div class="img" role="img" aria-label="Jewelry hero image"></div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="container">
+                        <h2>Featured Products</h2>
+                        <p class="lead">Handpicked selections from our latest show.</p>
+                        <div class="grid grid-4">
+                            <article class="card product">
+                                <div class="thumb"></div>
+                                <div class="body">
+                                    <h3>Diamond Ring</h3>
+                                    <p class="price">₹1,299</p>
+                                </div>
+                            </article>
+                            <article class="card product">
+                                <div class="thumb"></div>
+                                <div class="body">
+                                    <h3>Gold Necklace</h3>
+                                    <p class="price">₹899</p>
+                                </div>
+                            </article>
+                            <article class="card product">
+                                <div class="thumb"></div>
+                                <div class="body">
+                                    <h3>Pearl Earrings</h3>
+                                    <p class="price">₹450</p>
+                                </div>
+                            </article>
+                            <article class="card product">
+                                <div class="thumb"></div>
+                                <div class="body">
+                                    <h3>Silver Bracelet</h3>
+                                    <p class="price">₹320</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                <footer class="site-footer">
+                    <div class="container">
+                        2025 Jewelry Show. All rights reserved.
+                    </div>
+                </footer>
+</body>
+</html>
+
+</asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

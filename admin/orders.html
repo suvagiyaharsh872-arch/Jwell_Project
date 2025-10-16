@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin | Orders</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+  <link rel="stylesheet" href="../assets/admin.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html"><span class="brand-badge"></span>Jewelry Admin</a>
+      <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a class="active" href="orders.html">Orders</a>
+        <a href="customers.html">Customers</a>
+        <a href="settings.html">Settings</a>
+        <a href="../index.html">View Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="admin-page-title">Orders</h1>
+
+    <section class="card">
+      <table class="table">
+        <thead><tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th></tr></thead>
+        <tbody>
+          <tr><td>#1001</td><td>Priya K</td><td>2</td><td>₹1,780</td><td><span class="status ok">Completed</span></td><td>10-09-2025</td></tr>
+          <tr><td>#1002</td><td>Rahul M</td><td>1</td><td>₹520</td><td><span class="status muted">Shipped</span></td><td>11-09-2025</td></tr>
+          <tr><td>#1003</td><td>Anita S</td><td>3</td><td>₹2,345</td><td><span class="status warn">Pending</span></td><td>12-09-2025</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

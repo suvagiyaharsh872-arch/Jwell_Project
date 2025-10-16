@@ -1,0 +1,72 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AL.master.cs" Inherits="jwell_project.admin.AL" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <meta charset="utf-8" />
+                    <meta name="viewport" content="width=device-width,initial-scale=1" />
+                    <title>Admin | Login</title>
+                    <link rel="stylesheet" href="../assets/styles.css" />
+                    <link rel="stylesheet" href="../assets/admin.css" />
+                    <meta name="robots" content="noindex, nofollow" />
+                    <meta name="description" content="Admin login for Jewelry Show." />
+                </head>
+                <body>
+                    <a class="skip-link" href="#main-content">Skip to main content</a>
+                    <header class="site-header">
+                        <div class="container bar">
+                            <a class="brand" href="../index.aspx"><span class="brand-badge"></span>Jewelry Admin</a>
+                            <nav class="nav">
+                                <a href="login.aspx">Login</a>
+                                <a href="register.aspx">Register</a>
+                            </nav>
+                        </div>
+                    </header>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                <main id="main-content" class="auth-wrap">
+                    <section class="card auth-card">
+                        <h1 class="auth-title">Admin Login</h1>
+                        <form action="#" method="post">
+                            <div>
+                                <label for="email">Email</label>
+                                <input class="input" id="email" name="email" type="email" required />
+                            </div>
+                            <div style="margin-top: 12px;">
+                                <label for="password">Password</label>
+                                <input class="input" id="password" name="password" type="password" required />
+                            </div>
+                            <div style="margin-top: 18px; display: flex; align-items: center; gap: 8px;">
+                                <input id="remember" type="checkbox" />
+                                <label for="remember" style="margin: 0; font-weight: 500;">Remember me</label>
+                            </div>
+                            <button class="btn" type="submit" style="margin-top: 16px; width: 100%;">Sign in</button>
+                        </form>
+                        <p class="auth-alt">New admin? <a href="register.aspx">Request access</a></p>
+                    </section>
+                </main>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                <footer class="site-footer">
+                    <div class="container">&copy; 2025 Jewelry Show</div>
+                </footer>
+</body>
+</html>
+
+</asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

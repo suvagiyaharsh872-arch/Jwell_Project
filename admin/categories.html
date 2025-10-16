@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin | Categories</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+  <link rel="stylesheet" href="../assets/admin.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html"><span class="brand-badge"></span>Jewelry Admin</a>
+      <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a class="active" href="categories.html">Categories</a>
+        <a href="orders.html">Orders</a>
+        <a href="customers.html">Customers</a>
+        <a href="settings.html">Settings</a>
+        <a href="../index.html">View Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="admin-page-title">Categories</h1>
+
+    <section class="card">
+      <table class="table">
+        <thead><tr><th>#</th><th>Name</th><th>Slug</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Rings</td><td>rings</td><td><span class="status ok">Active</span></td></tr>
+          <tr><td>2</td><td>Necklaces</td><td>necklaces</td><td><span class="status ok">Active</span></td></tr>
+          <tr><td>3</td><td>Earrings</td><td>earrings</td><td><span class="status ok">Active</span></td></tr>
+          <tr><td>4</td><td>Bracelets</td><td>bracelets</td><td><span class="status muted">Hidden</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h2 style="margin:0 0 12px;">Add Category</h2>
+      <form action="#" method="post">
+        <div class="form-row">
+          <div><label for="cname">Name</label><input class="input" id="cname" required /></div>
+          <div><label for="cslug">Slug</label><input class="input" id="cslug" /></div>
+        </div>
+        <div>
+          <label for="cdesc">Description</label>
+          <textarea class="input" id="cdesc" rows="4"></textarea>
+        </div>
+        <button class="btn" type="submit">Create Category</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

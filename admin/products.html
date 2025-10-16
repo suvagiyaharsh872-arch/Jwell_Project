@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin | Products</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+  <link rel="stylesheet" href="../assets/admin.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html"><span class="brand-badge"></span>Jewelry Admin</a>
+      <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="orders.html">Orders</a>
+        <a href="customers.html">Customers</a>
+        <a href="settings.html">Settings</a>
+        <a href="../index.html">View Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="admin-page-title" style="display:flex;align-items:center;justify-content:space-between;">
+      <h1 style="margin:0;">Products</h1>
+      <a class="btn" href="#add">Add Product</a>
+    </div>
+
+    <section class="card">
+      <table class="table">
+        <thead>
+          <tr><th>#</th><th>Name</th><th>Category</th><th>Price</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Diamond Ring</td><td>Rings</td><td>₹1,299</td><td><span class="status ok">Published</span></td></tr>
+          <tr><td>2</td><td>Gold Necklace</td><td>Necklaces</td><td>₹899</td><td><span class="status muted">Draft</span></td></tr>
+          <tr><td>3</td><td>Pearl Earrings</td><td>Earrings</td><td>₹450</td><td><span class="status ok">Published</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="add" class="card" style="margin-top:18px;">
+      <h2 style="margin:0 0 12px;">Add New Product</h2>
+      <form action="#" method="post">
+        <div class="form-row">
+          <div><label for="pname">Product Name</label><input class="input" id="pname" required /></div>
+          <div>
+            <label for="pcat">Category</label>
+            <select id="pcat">
+              <option>Rings</option><option>Necklaces</option><option>Earrings</option><option>Bracelets</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div><label for="price">Price (₹)</label><input class="input" id="price" type="number" step="0.01" required /></div>
+          <div><label for="sku">SKU</label><input class="input" id="sku"/></div>
+        </div>
+        <div><label for="pdesc">Description</label><textarea class="input" id="pdesc" rows="5"></textarea></div>
+        <div><label for="pimg">Image</label><input class="input" id="pimg" type="file"/></div>
+        <button class="btn" type="submit">Create Product</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
